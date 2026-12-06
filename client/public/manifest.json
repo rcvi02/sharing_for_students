@@ -1,0 +1,9 @@
+{
+  "name": "StudySphere — Academic SaaS Workspace",
+  "short_name": "StudySphere",
+  "start_url": "/dashboard",
+  "display": "standalone",
+  "background_color": "#FAF9F6",
+  "theme_color": "#0F172A",
+  "description": "Learn Together. Share Knowledge. Grow Together."
+}
